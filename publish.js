@@ -5,13 +5,13 @@
 
 // 1. 国内直连免翻线路配置（主干域定期轮换，支持随机子域防拦截）
 const DIRECT_FIXED_LINES = [
-  { name: '国内直连线路 01 (官方主推)', url: 'https://91e8b.ynnaguvm.cc', tag: '推荐', tagClass: 'tag-fast', featured: true },
-  { name: '国内直连线路 02 (多线直连)', url: 'https://228ae.ywvqegjre.cc', tag: '直连', tagClass: 'tag-fast' }
+  { name: '国内直连线路 01 (官方主推)', url: 'https://sbut.ywgsvvogk.cc', tag: '推荐', tagClass: 'tag-fast', featured: true },
+  { name: '国内直连线路 02 (多线直连)', url: 'https://hgtd2j.jwqpimlcx.cc', tag: '直连', tagClass: 'tag-fast' }
 ];
 
 const DIRECT_ROTATE_BASES = [
-  { base: 'ynnaguvm.cc', label: '国内备用线路 03 (随机加速域)', tag: '免翻', tagClass: 'tag-fast' },
-  { base: 'ywvqegjre.cc', label: '国内备用线路 04 (容灾直连域)', tag: '备用', tagClass: 'tag-backup' }
+  { base: 'ywgsvvogk.cc', label: '国内备用线路 03 (随机加速域)', tag: '免翻', tagClass: 'tag-fast' },
+  { base: 'jwqpimlcx.cc', label: '国内备用线路 04 (容灾直连域)', tag: '备用', tagClass: 'tag-backup' }
 ];
 
 const SUBDOMAIN_POOL = [
@@ -29,7 +29,7 @@ const HIGH_SPEED_LINES = [
 // 3. 官方永久与自有域名（严格对齐 huangguoai.com/official/ 与 /go-home/）
 const PERMANENT_DOMAINS = [
   { name: '唯一官方网站 / 内容主站', url: 'https://huangguoai.com', tag: '唯一官网', tagClass: 'tag-perm', featured: true },
-  { name: '最新中转入口 (实时更新)', url: 'https://hgai67.com', tag: '最新中转', tagClass: 'tag-fast' },
+  { name: '最新中转入口 (实时更新)', url: 'https://hgai68.com', tag: '最新中转', tagClass: 'tag-fast' },
   { name: '永久中转页 / 防失联主干', url: 'https://huangguoai.ai', tag: '永久中转', tagClass: 'tag-cf' },
   { name: '品牌介绍与创作者合作', url: 'https://huangguoai.me', tag: '品牌合作', tagClass: 'tag-backup' }
 ];
