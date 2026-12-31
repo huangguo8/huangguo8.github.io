@@ -29,7 +29,7 @@ const HIGH_SPEED_LINES = [
 // 3. 官方永久与自有域名（严格对齐 huangguoai.com/official/ 与 /go-home/）
 const PERMANENT_DOMAINS = [
   { name: '唯一官方网站 / 内容主站', url: 'https://huangguoai.com', tag: '唯一官网', tagClass: 'tag-perm', featured: true },
-  { name: '最新中转入口 (实时更新)', url: 'https://hgai68.com', tag: '最新中转', tagClass: 'tag-fast' },
+  { name: '最新中转入口 (实时更新)', url: 'https://hgai69.com', tag: '最新中转', tagClass: 'tag-fast' },
   { name: '永久中转页 / 防失联主干', url: 'https://huangguoai.ai', tag: '永久中转', tagClass: 'tag-cf' },
   { name: '品牌介绍与创作者合作', url: 'https://huangguoai.me', tag: '品牌合作', tagClass: 'tag-backup' }
 ];
