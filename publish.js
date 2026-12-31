@@ -1,17 +1,17 @@
 /**
  * 黄果短剧 (Huangguo AI) - 官方地址发布页交互脚本
- * 数据同步自 huangguoai.com/go-home/、huangguoai.com/official/ 与 huangguo88.pages.dev (2026-12-28)
+ * 数据同步自 huangguoai.com/go-home/、huangguoai.com/official/ 与 huangguo88.pages.dev (2026-12-31)
  */
 
 // 1. 国内直连免翻线路配置（主干域定期轮换，支持随机子域防拦截）
 const DIRECT_FIXED_LINES = [
-  { name: '国内直连线路 01 (官方主推)', url: 'https://sbut.ywgsvvogk.cc', tag: '推荐', tagClass: 'tag-fast', featured: true },
-  { name: '国内直连线路 02 (多线直连)', url: 'https://hgtd2j.jwqpimlcx.cc', tag: '直连', tagClass: 'tag-fast' }
+  { name: '国内直连线路 01 (官方主推)', url: 'https://f9zi.fjbrgaleea.cc', tag: '推荐', tagClass: 'tag-fast', featured: true },
+  { name: '国内直连线路 02 (多线直连)', url: 'https://kk74a.vudkjtwtked.cc', tag: '直连', tagClass: 'tag-fast' }
 ];
 
 const DIRECT_ROTATE_BASES = [
-  { base: 'ywgsvvogk.cc', label: '国内备用线路 03 (随机加速域)', tag: '免翻', tagClass: 'tag-fast' },
-  { base: 'jwqpimlcx.cc', label: '国内备用线路 04 (容灾直连域)', tag: '备用', tagClass: 'tag-backup' }
+  { base: 'fjbrgaleea.cc', label: '国内备用线路 03 (随机加速域)', tag: '免翻', tagClass: 'tag-fast' },
+  { base: 'vudkjtwtked.cc', label: '国内备用线路 04 (容灾直连域)', tag: '备用', tagClass: 'tag-backup' }
 ];
 
 const SUBDOMAIN_POOL = [
